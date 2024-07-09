@@ -4,6 +4,6 @@ A minimal axial tilt saves both poles from meaningful [[seasons|Seasons on Mearn
 
 A [[recent discovery|Auroral Transit]], but it is this aurora that allows for travel between hemispheres. The magical ley lines that cause the aurora function as a highway, linking pole to pole, that skilled users of the arcane can latch onto to jump between hemispheres.
 
-#The North
+# The North
 
-#The South
+# The South
