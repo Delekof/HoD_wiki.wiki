@@ -15,6 +15,7 @@
 * [[Centaur]]
 * [[Beastfolk]]
 * [[Mbala]]
+* [[Mbala constructs]]
 * [[Irigibi]]
 * [[Goblins]]
 * [[Bugbears]]
