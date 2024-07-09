@@ -1,0 +1,22 @@
+# Northern Peoples
+* [[Humans]]
+* [[Dwarves]]
+* [[Gnomes]]
+* [[Halflings]]
+* [[Goliaths]]
+
+# Southern Peoples
+* [[Drow]]
+* [[Wood Elves]]
+* [[Half-elves]]
+* [[Lizardfolk]]
+* [[Kobolds]]
+* [[Dragonborn]]
+* [[Centaur]]
+* [[Beastfolk]]
+* [[Mbala]]
+* [[Irigibi]]
+* [[Goblins]]
+* [[Bugbears]]
+* [[Orcs]]
+* [[Hobgoblins]]
