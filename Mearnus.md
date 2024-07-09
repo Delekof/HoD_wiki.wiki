@@ -4,8 +4,8 @@ A minimal axial tilt saves both poles from meaningful [[seasons|Seasons on Mearn
 
 A [[recent discovery|Auroral Transit]], but it is this aurora that allows for travel between hemispheres. The magical ley lines that cause the aurora function as a highway, linking pole to pole, that skilled users of the arcane can latch onto to jump between hemispheres.
 
-## The North
+# The North
 Empires have risen and fallen in this hemisphere. Vast tracks of habitable land, uninterrupted by oceans or deserts have allowed for complex networks of trade, with the silks of the Great Central Kingdom flowing all through to the united iron dukedoms without the need for any perilous journeys. At least, that was the case until the Aswat straits were blocked off by the Yenisseri. With the polar mountains barely passable, and circumvention via the Endless Desert practically suicidal, the kingdoms on either side of the Old Ridge are almost entirely isolated from each other.
 
-## The South
+# The South
 The "South" is a name given by those not from it. Its denizens were merely living in "the World" until strange people arrived, with unknown magics that draw not upon nature but some other force bizarrely  tied to the parchments they carry.
