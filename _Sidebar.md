@@ -12,4 +12,4 @@
 > - [Gameplay Suggestions](Playing-the-Game)
 > - [Premade Campaigns](Campaigns)
 > - [Creatures](Creatures)
-> - [Loot](Loot)
+> - [Loot](Items)
