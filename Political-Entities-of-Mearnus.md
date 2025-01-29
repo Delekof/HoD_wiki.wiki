@@ -14,7 +14,7 @@
 
 ### Kivus
 
-##The Middle Rim
+## The Middle Rim
 
 ### The Yenisseri Empire
 
@@ -31,7 +31,7 @@
 ## Steppe Tribes
 
 
-#The South
+# The South
 
 ## Elves
 
