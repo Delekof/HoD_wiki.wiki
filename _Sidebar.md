@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Mearnus](Mearnus)
+- [A Broad History](History)
 - Character Options
 > - [Races](Peoples)
 > - [Religion](Religions)
