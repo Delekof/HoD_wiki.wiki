@@ -6,4 +6,4 @@ You can start off by reading about [[the world|Mearnus]] the campaign is set on,
 
 For added mechanics, there's new [loot](Items), [backgrounds](Backgrounds), [subclasses](Subclasses), [religions](Religions), and [creatures](Creatures) to fight.
 
-Then, of course, are the [campaigns][Campaigns]
+Then, of course, are the [campaigns](Campaigns).
