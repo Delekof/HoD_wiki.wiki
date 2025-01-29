@@ -275,7 +275,8 @@ The arquebus requires regular maintenance to
 ensure optimal performance. It functions best in
 open spaces and may be cumbersome in
 confined areas.
-POTION OF MAGIC INHIBITION
+
+## POTION OF MAGIC INHIBITION
 Potion
 This vial contains a thick, dark liquid with
 swirling patterns that seem to absorb light. The
