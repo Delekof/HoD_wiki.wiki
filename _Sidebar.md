@@ -2,8 +2,8 @@
 
 - [Home](Home)
 - [Mearnus](Mearnus)
-> - [Peoples](Peoples)
 - Character Options
+> - [Races](Peoples)
 > - [Religion](Religions)
 > - [Subclasses](Subclasses)
 > - [Spells](Spells)
