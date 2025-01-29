@@ -7,5 +7,78 @@ A [[recent discovery|Auroral Transit]], but it is this aurora that allows for tr
 # The North
 Empires have risen and fallen in this hemisphere. Vast tracks of habitable land, uninterrupted by oceans or deserts have allowed for complex networks of trade, with the silks of the Great Central Kingdom flowing all through to the united iron dukedoms without the need for any perilous journeys. At least, that was the case until the Aswat straits were blocked off by the Yenisseri. With the polar mountains barely passable, and circumvention via the Endless Desert practically suicidal, the kingdoms on either side of the Old Ridge are almost entirely isolated from each other.
 
+## The Xendorian Kingdoms
+
+### Foruria
+
+### Esperia
+
+### The United Iron Dukedoms
+
+### The Supreme Bishopric
+
+### Morean Remnants
+
+### Kivus
+
+## The Middle Rim
+
+### The Yenisseri Empire
+
+### The Bahsaid Caliphate
+
+## The Far Side
+
+### Daharat
+
+### Border Kingdoms
+
+### The Great Central Kingdom
+
+## Steppe Tribes
+
+
 # The South
 The "South" is a name given by those not from it. Its denizens were merely living in "the World" until strange people arrived, with unknown magics that draw not upon nature but some other force bizarrely  tied to the parchments they carry.
+
+## Elves
+
+### The Great Elven Forest
+
+### The Drow Triple Alliance
+
+### Tlolocan
+
+### The Drow Colonies
+
+### Wood Elf traders
+
+## Beast Folk
+
+### The Centaur Tribes
+
+### The Satyr Tribes
+
+## Reptilians
+
+### The Kobolds and Lizardfolk
+
+### The Sedentary Dragonborn
+
+### The Nomadic Dragonborn
+
+## Tabaxi
+
+### The God-King Oasis
+
+### The Black Paw
+
+## Aarakocra
+
+## Goblinoids
+
+### Goblin Principalities
+
+### Orc Tribes
+
+### The Hobgoblin Empire
