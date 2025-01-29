@@ -367,3 +367,56 @@ message will hear it in their minds, as if
 whispered by the wind. The message lingers for
 a moment and then fades, leaving no physical
 trace of the sender
+
+\DndItemHeader{Drakonhart's Valor}{Weapon (Greatsword), Legendary}
+This magnificent greatsword is a symbol of Capitán Reyna Drakonhart's unwavering loyalty and leadership. When wielded by Reyna, it grants her the following abilities:
+\begin{itemize}
+  \item \textbf{Inspiring Presence:} While holding Drakonhart's Valor, Reyna can use a bonus action to bolster the resolve of her allies. All friendly creatures within 30 feet who can see and hear her gain advantage on saving throws against being frightened and can add her Charisma modifier to their damage rolls on melee attacks. This effect lasts for 1 minute and can be used once per long rest.
+  \item \textbf{Commanding Strike:} Reyna can use Drakonhart's Valor to issue a commanding strike. When she lands a critical hit with the greatsword, the target must make a DC 18 Wisdom saving throw or be charmed by Reyna for 1 minute. The charmed creature can repeat the saving throw at the end of each of its turns.
+  \item \textbf{Indomitable Loyalty:} Reyna has advantage on saving throws against being frightened, and she can't be frightened while attuned to Drakonhart's Valor.
+\end{itemize}
+
+\DndItemHeader{Sombrașar's Stratagem}{Weapon (Flamethrower), Legendary}
+Sombrașar's Stratagem is a unique flamethrower specially designed for Comandante Alessio Sombrașar. It harnesses the power of fire and strategy, granting Alessio the following abilities:
+\begin{itemize}
+  \item \textbf{Inferno Burst:} Alessio can use Sombrașar's Stratagem to release a fiery burst in a 30-foot cone. Each creature in that area must make a DC 18 Dexterity saving throw, taking 8d6 fire damage on a failed save or half as much damage on a successful one. This ability can be used once per short rest.
+  \item \textbf{Tactical Mastery:} Alessio gains proficiency in the Persuasion and Insight skills. Additionally, when he makes an Intelligence (Investigation) check, he can roll an additional d4 and add it to the total.
+  \item \textbf{Strategic Escape:} As a reaction, Alessio can use Sombrașar's Stratagem to create a wall of fire in a 20-foot radius around him. This wall provides full cover, and he can move through it as if it were difficult terrain. The wall lasts for 1 minute or until Alessio dismisses it.
+\end{itemize}
+
+\DndItemHeader{Ventofuego's Vengeance}{Weapon (Mace), Legendary}
+Ventofuego's Vengeance is a mighty mace designed for Sargenta Marcella Ventofuego's relentless combat style. When wielded by Marcella, it grants her the following abilities:
+\begin{itemize}
+  \item \textbf{Unyielding Strike:} Marcella can use Ventofuego's Vengeance to deliver devastating blows. When she rolls a 20 on an attack roll with the mace, the target must make a DC 18 Strength saving throw or be knocked prone. On a successful save, the creature is pushed 10 feet away from Marcella.
+  \item \textbf{Battle-Hardened:} Marcella's hit point maximum increases by 20, and she gains an additional +2 bonus to her AC.
+  \item \textbf{Fury of the Sargenta:} Marcella can unleash her fury with Ventofuego's Vengeance. Once per long rest, she can enter a state of intense combat. For 1 minute, she gains advantage on all attack rolls, resistance to bludgeoning, piercing, and slashing damage, and deals an extra 2d6 radiant damage with each successful mace attack.
+\end{itemize}
+
+\DndItemHeader{Drakonhart's Precision}{Weapon (Longbow), Legendary}
+Drakonhart's Precision is a longbow that complements Teniente Lucca Drakonhart's unmatched marksmanship. When wielded by Lucca, it grants him the following abilities:
+\begin{itemize}
+  \item \textbf{Deadshot:} Lucca's attacks with Drakonhart's Precision are incredibly precise. When he scores a critical hit with the longbow, the target must make a DC 18 Constitution saving throw or be instantly killed. Creatures immune to critical hits or death effects are unaffected.
+  \item \textbf{Master Archer:} Lucca gains proficiency with longbows, and his Dexterity score increases by 2. He also gains advantage on Dexterity (Stealth) checks.
+  \item \textbf{Eagle's Eye:} Lucca can focus his sight like an eagle, allowing him to see great distances with clarity. He can see objects and creatures up to 5 miles away as if they were 100 feet away. Additionally, he can spot hidden or invisible creatures within 1 mile.
+\end{itemize}
+
+\DndItemHeader{Hernández's Guile}{Wondrous Item (Cloak), Legendary (requires attunement)}
+Hernández's Guile is a magical cloak that enhances Panchuelo Hernández's diplomatic and strategic skills. When worn by Panchuelo, it grants them the following abilities:
+
+\textbf{Mastery of Deception:} Panchuelo has advantage on all Charisma (Deception) and Charisma (Persuasion) checks.
+
+\textbf{Emissary of Peace:} Panchuelo can cast the "Calm Emotions" spell at will without expending a spell slot. Additionally, they can cast "Geas" once per long rest.
+
+\textbf{Strategic Acumen:} Panchuelo gains proficiency in Intelligence (Investigation) and Wisdom (Insight). When making Intelligence or Wisdom checks, they can roll an additional d4 and add it to the total.
+
+\DndItemHeader{León's Benediction}{Wondrous Item (Amulet), Rare (requires attunement)}
+
+León's Benediction is a sacred amulet worn by Iago de León. It enhances his clerical abilities and allows him to fulfil his role as a spiritual leader in Adán's conquest. When attuned to this amulet, Iago gains the following abilities:
+
+\begin{itemize}
+  \item \textbf{Divine Aura:} While wearing León's Benediction, Iago exudes a calming and inspiring aura. Allied creatures within 30 feet of Iago gain advantage on saving throws against being frightened.
+  
+  \item \textbf{Blessed Healing:} Iago's healing spells are empowered by the amulet. Whenever he casts a spell that restores hit points, the amount of healing is increased by an additional 50% (rounded up).
+  
+  \item \textbf{Channel Divinity Enhancement:} León's Benediction grants an additional use of Channel Divinity per short rest.
+\end{itemize}
