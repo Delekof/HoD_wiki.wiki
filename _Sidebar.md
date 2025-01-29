@@ -9,7 +9,7 @@
 > - [Spells](Spells)
 > - [Feats](Feats)
 - DM Zone
-> - [Gameplay Suggestions](Playing the Game)
+> - [Gameplay Suggestions](Playing-the-Game)
 > - [Premade Campaigns](Campaigns)
 > - [Creatures](Creatures)
 > - [Loot](Loot)
