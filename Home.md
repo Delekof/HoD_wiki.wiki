@@ -4,6 +4,6 @@ This is where you can find information about the Heart of Darkness game world, a
 
 You can start off by reading about [[the world|Mearnus]] the campaign is set on, or dive right into the [[history of the world|History]], or its various [[inhabitants|Peoples]].
 
-For added mechanics, there's new [loot](Items), [backgrounds](Backgrounds), [subclasses](Subclasses), [religions](Religions), and [creatures](Creatures) to fight.
+For added mechanics, there's new [loot](Items), [backgrounds](Backgrounds), [subclasses](Subclasses), [spells](Spells), [feats](Feats), [religions](Religions), and [creatures](Creatures) to fight.
 
 Then, of course, are the [campaigns](Campaigns).
