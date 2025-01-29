@@ -83,4 +83,4 @@ The "South" is a name given by those not from it. Its denizens were merely livin
 
 ### The Hobgoblin Empire
 
-# The Equato
+# The Equator
