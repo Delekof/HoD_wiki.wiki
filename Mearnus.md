@@ -21,6 +21,8 @@ Empires have risen and fallen in this hemisphere. Vast tracks of habitable land,
 
 ### Kivus
 
+### Many Other Kingdoms
+
 ## The Middle Rim
 
 ### The Yenisseri Empire
