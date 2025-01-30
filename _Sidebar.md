@@ -6,6 +6,7 @@
 - [A Broad History](History)
 - Character Options
 > - [Races](Peoples)
+> - [Backgrounds](Backgrounds)
 > - [Religion](Religions)
 > - [Subclasses](Subclasses)
 > - [Spells](Spells)
