@@ -85,11 +85,9 @@ such as rulership, trade, nobility, and warfare.
 
 ### The Tchazzari
 
-::: epigraph
 "You just got Tchazzed"
 
-Tchazz
-:::
+-Tchazz
 
 Kobolds worship a big red dragon from Cotal Pixxu, though other dragons
 are members of this pantheon. The kobold myths hold that this dragon
