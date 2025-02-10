@@ -14,5 +14,6 @@
 - DM Zone
 > - [Gameplay Suggestions](Playing-the-Game)
 > - [Premade Campaigns](Campaigns)
+> - [Scenarios](Scenarios)
 > - [Creatures](Creatures)
 > - [Loot](Items)
