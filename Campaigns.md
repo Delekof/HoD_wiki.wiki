@@ -33,7 +33,7 @@ As the first true rebellion against the ruling powers begins, the party must cho
 
 Key Themes: Revolution, espionage, class struggle, political maneuvering.
 
-## (Act V: The Final Revolution)(ACT%20V)
+## [Act V: The Final Revolution](ACT%20V)
 The fate of the world is on the line as the final battle for freedom, control, or compromise takes shape. With ideologies clashing and magic itself threatened, the party must decide what kind of future they want to fight for—and at what cost.
 
 Key Themes: Grand-scale war, ideological conflict, the future of civilization, legacy.
