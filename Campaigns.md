@@ -13,12 +13,12 @@ The first act follows the initial northern invasion into the Drow Empire. The pa
 
 Key Themes: War, survival, political intrigue, shifting alliances.
 
-## Act II: The Plague
+## [Act II: The Plague](ACT%20II)
 Twenty years after the invasion, a deadly plague ravages the land, reducing the population to a fraction of what it once was. While the invaders remain immune, the remaining native populations struggle to survive. The party must embark on a desperate journey to uncover a cure, discovering dark secrets, lost knowledge, and the moral cost of saving the world.
 
 Key Themes: Disease, apocalyptic horror, sacrifice, moral dilemmas.
 
-## Act III: The Expedition
+## [Act III: The Expedition](ACT%20III)
 Eighty years after the invasion, the world has stabilized, and a new generation embarks on a grand expedition. The party will travel across unknown lands, encounter rival civilizations, and uncover the remnants of lost empires. Their ultimate journey will lead them to a weapon capable of altering the fabric of reality, culminating in a decision that could change the fate of the gods themselves.
 
 Key Themes: Exploration, discovery, existential choices, philosophical conflicts.
@@ -28,12 +28,12 @@ Key Themes: Exploration, discovery, existential choices, philosophical conflicts
 # The New Age
 A political and ideological sequel to The Twin Worlds Saga, this campaign focuses on the struggle for self-determination, revolution, and the fate of magic in a new era.
 
-## Act I: The First Revolution
+## [Act IV: The First Revolution](ACT%20II)
 As the first true rebellion against the ruling powers begins, the party must choose whether to support, infiltrate, or undermine the revolution. Players will navigate a world still healing from the plague, with factions vying for dominance and new ideas challenging the old order.
 
 Key Themes: Revolution, espionage, class struggle, political maneuvering.
 
-## Act II: The Final Revolution
+## (Act V: The Final Revolution)(ACT%20V)
 The fate of the world is on the line as the final battle for freedom, control, or compromise takes shape. With ideologies clashing and magic itself threatened, the party must decide what kind of future they want to fight for—and at what cost.
 
 Key Themes: Grand-scale war, ideological conflict, the future of civilization, legacy.
