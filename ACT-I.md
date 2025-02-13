@@ -1,3 +1,4 @@
+
 # Act I: Adán's Invasion
 
 ## Introduction  
@@ -13,21 +14,169 @@ Their choices will determine who survives the fall.
 
 ---
 
-## **Chapter 1: The Temple That Hungers**
-- The party begins inside an **ancient, abandoned temple** deep in the **Wood Elf forests**.  
-- Unbeknownst to them, the **entire structure is a massive mimic**, forcing a desperate escape.  
-- Fleeing into the jungle, they encounter **Northern scouts**, leading to:  
-  - **A skirmish** where victory means little, as reinforcements arrive.  
-  - **A desperate retreat**, choosing whether to hide or misdirect their enemies.  
-- Their journey toward safety begins.  
+## **Session 1: The Hungering Temple**  
+### Summary  
+The party wakes inside an **ancient temple**, abandoned in the heart of the **Wood Elf Forest**. Soon, they realize the structure itself is alive—**a massive mimic**. As they flee, **Northern Invaders** arrive, drawn by rumors of treasure.  
 
-## **Chapter 2: War on the Horizon**
-- Seeking shelter in a **Drow settlement**, they find it **already occupied** by invaders.  
-- The party must **circumvent the town**, witnessing:  
-  - **Occupied streets**, where drow citizens live in fear.  
-  - **Northern patrols**, seeking resistance fighters.  
-  - **Public executions** of those who oppose Adán Juez.  
-- With no choice but to press on, they travel toward **the next village** to warn them.  
+### Key Events  
+- **Exploring the temple ruins** (puzzle-solving, history clues, early loot).  
+- **Mimic attack!** The entire structure shifts as it tries to consume them.  
+- **Escape the temple**, pursued by shifting walls and pseudopods.  
+- **Northern Scout Encounter** – First taste of the invaders.  
+
+### Major NPCs  
+- **Captain Haldrek** (Placeholder: Ruthless, pragmatic lieutenant of Adán Juez).  
+- **Drow Hermit** (Lives near the temple, warns of the invasion).  
+
+### Choices & Consequences  
+- **Fight or Flee?** Fighting the mimic might get extra loot but is **deadly**.  
+- **Scout Fight or Avoid?** A **risky ambush** or **stealthy escape** affects how much the scouts report back.  
+
+---
+
+## **Session 2: Pursued by the North**  
+### Summary  
+Having escaped, the party **rushes through the forest**. The invaders are on their heels. They must navigate dangerous terrain and decide their path.  
+
+### Key Events  
+- **Travel skill challenge** – Avoid being tracked.  
+- **Northern Encampment** – Chance to sneak past or sabotage.  
+- **The Chase Begins** – The party is hunted!  
+
+### Major NPCs  
+- **Drow Refugees** – Fleeing ahead, they may provide info.  
+- **Northern Hunter Squad** – Fast, brutal, and tireless.  
+
+### Choices & Consequences  
+- **Sabotage the camp?** Delays the enemy but **risks alerting more soldiers**.  
+- **Help the refugees?** Gains **favor** but **slows the party**.  
+
+---
+
+## **Session 3: The Occupied Town**  
+### Summary  
+The party reaches a **Drow village**—but it’s already fallen. The Northern Invaders have taken control, forcing the party to find another route.  
+
+### Key Events  
+- **Scouting the occupied town** – See how the invaders govern.  
+- **Avoiding patrols** – Choose a path around the settlement.  
+- **Moral Dilemma** – A **Drow noble** is about to be executed. Do they intervene?  
+
+### Major NPCs  
+- **Commander Ervig** – Charismatic, believes in “civilized conquest.”  
+- **Drow Resistance Contact** – Offers to smuggle people out.  
+
+### Choices & Consequences  
+- **Rescue the noble?** Risks discovery but gains a **powerful ally**.  
+- **Ignore the town?** Ensures safety but **misses key intelligence**.  
+
+---
+
+## **Session 4: The Road to Tolocan**  
+### Summary  
+The party continues their escape but **crosses paths with a doomed Drow warband**—too small to win, marching toward death.  
+
+### Key Events  
+- **Watching the warband march** – Do they warn them?  
+- **Random wilderness encounters** (predators, hazards).  
+- **Reaching a border town** – The **last friendly village** before the empire proper.  
+
+### Major NPCs  
+- **Drow Warband Captain** – Proud, refuses retreat.  
+- **Border Village Elder** – Cynical, warns of the invasion’s strength.  
+
+### Choices & Consequences  
+- **Warn the warband?** Delays their death but **draws attention**.  
+- **Trade in town?** Can get supplies but risks **being noticed**.  
+
+---
+
+## **Session 5: The Trial of Trust**  
+### Summary  
+The party reaches **Tolocan**, the last free Drow city. The council demands a **test** before offering help.  
+
+### Key Events  
+- **Trial 1:** Mediate between **Drow farmers and Centaur raiders**.  
+- **Trial 2:** Defend a hamlet against **bandits or beasts**.  
+
+### Major NPCs  
+- **Tolocan Council Member** – Wary of outsiders.  
+- **Centaur Chieftain** – Has a legitimate claim to the land.  
+
+### Choices & Consequences  
+- **Fail the trials?** Tolocan **refuses aid**.  
+- **Convince the Centaur?** Establishes **future peace**.  
+
+---
+
+## **Session 6: The Betrayal**  
+### Summary  
+Tolocan suddenly **celebrates an alliance**—**with the Northern Invaders!** The party is now **trapped** and must escape.  
+
+### Key Events  
+- **Grand Feast** – Realization of betrayal.  
+- **Northern Officers Arrive** – They recognize the party.  
+- **Escape from Tolocan** – Chase sequence!  
+
+### Major NPCs  
+- **Tolocan Leader** – Justifies the alliance.  
+- **Northern General** – Mocking, lets the party “go.”  
+
+### Choices & Consequences  
+- **Sneak or fight?** Escaping unnoticed helps later.  
+- **Confront the leader?** Changes **future relations**.  
+
+---
+
+## **Session 7-9: The Capital in Crisis**  
+- **Traveling as refugees** (Sessions 7-8).  
+- **Reaching the Drow Grand Temple City** (Session 9).  
+
+- The **Spymaster** appears as a “prophet.”  
+- The **Temple is damaged**, symbolizing a **crisis of faith**.  
+- The **Party is sent to the Imperial Capital**.  
+
+---
+
+## **Session 10-11: The Emperor’s Folly**  
+### Summary  
+The **Emperor refuses to act**, believing in his **divine invulnerability**. Meanwhile, **Adán Juez’s army is welcomed into the city**.  
+
+### Key Events  
+- **Urban exploration** – Meet merchants, nobles, spies.  
+- **Audience with the Emperor** – A **vain, deluded ruler**.  
+- **The Enemy Walks In** – The army enters peacefully.  
+
+### Choices & Consequences  
+- **Do they attempt to warn the people?**  
+- **Do they side with the Spymaster?**  
+
+---
+
+## **Session 12-15: The Final Choice**  
+### Summary  
+- **The Invaders leave to fight a reprisal force**.  
+- **A lieutenant is left behind to rule the city**.  
+- **The Party must choose how to act**.  
+
+### Options:  
+1. **Follow the Invaders** – Influence the coming battle.  
+2. **Rescue the Emperor** – Prevent his **execution**.  
+3. **Fortify the city** – Prepare for the next wave.  
+4. **Stage a Rebellion** – Risk mass bloodshed.  
+
+### Final Consequences  
+- If the city **rebels too soon**, it is **slaughtered**.  
+- If the **reprisal force loses**, the **invasion expands**.  
+- If the **party does nothing**, **chaos reigns**.  
+- Regardless… **the plague will come.**  
+
+---
+
+## **Campaign Wrap-Up**
+- The **Drow Empire collapses**.  
+- **Adán Juez’s fate is set up** for the next campaign.  
+- The **Plague begins spreading**—the party just doesn’t know it yet.  
 
 - **Encounters along the road:**  
   - **A doomed Drow warband**, outnumbered and marching to their death.  
