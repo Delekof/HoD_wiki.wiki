@@ -6,14 +6,19 @@
 > - [Goliaths](#goliaths)
 - [Southern Peoples](#southern-peoples)
 > - [Irigibi](#irigibi)
-> - [](#)
-> - [](#)
-> - [](#)
-> - [](#)
-> - [](#)
-> - [](#)
-> - [](#)
-> - [](#)
+> - [Bugbears](#bugbears)
+> - [Centaur](#centaur)
+> - [Dragonborn](#dragonborn)
+> - [Elves](#elves)
+> - [Goblins](#goblins)
+> - [Half-elves](#half-elves)
+> - [Beastfolk](#beastfolk)
+> - [Hobgoblins](#hobgoblins)
+> - [Kobolds](#kobolds)
+> - [Lizardfolk](#lizardfolk)
+> - [Orcs](#orcs)
+> - [Mbala](#mbala)
+> - [Mbala Constructs](#mbala-constructs)
 
 # Northern Peoples
 
@@ -520,7 +525,7 @@ Universal Xymorian
 
 Barbarian, Cleric, Druid, Fighter, Ranger, Rogue, Sorcerer, Warlock
 
-### "Animal" peoples
+### Beastfolk
 
 In the untamed, enchanted realms that are the Satyr tribes' ancestral
 homelands, various fae wildfolk coexist in a harmonious, mystical
@@ -808,7 +813,7 @@ Wild animism
 
 Barbarian, Bard, Cleric, Druid, Ranger, Sorcerer, Warlock
 
-### mbala
+### Mbala
 
 To be a mbala is to hail from a realm of fabled beauty, where
 crystal-clear waters weave through the landscape, and the very notion of
@@ -862,7 +867,7 @@ Dexterity saving throws for 1 hour.
 against being charmed or frightened. Additionally, you can cast Pass
 without Trace once per long rest.
 
-### Mbala construct
+### Mbala constructs
 
 These remarkable wooden constructs serve dual purposes: as stalwart
 defenders against potential threats, including dragonborn incursions,
