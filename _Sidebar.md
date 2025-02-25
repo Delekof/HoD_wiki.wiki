@@ -11,6 +11,7 @@
 > - [Subclasses](Subclasses)
 > - [Spells](Spells)
 > - [Feats](Feats)
+> - [Character Ideas](Character-ideas)
 - DM Zone
 > - [Gameplay Suggestions](Playing-the-Game)
 > - [Premade Campaigns](Campaigns)
