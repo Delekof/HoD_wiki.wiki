@@ -1,4 +1,4 @@
-# ACT I
+# **Character Ideas: Act I – Adán’s Invasion**
 
 ## **Overview**
 
@@ -90,3 +90,17 @@ These are fully fleshed-out named characters for players who want a **prebuilt b
   - Align with the northern invaders, offering their leadership in exchange for power.
   - Exploit the chaos in the Drow Empire to take control.
   - Find a way to fuse technology and magic to cement their rule.
+
+### **Fu'ragal, the Exiled Lightbearer**
+
+- **Race/Class:** Mbala Warlock
+- **Background:** A noble of the Mbala royal family, Fu'ragal was born without innate sorcery—an unbearable disgrace for one of divine lineage. Cast aside and exiled from the kingdom oasis, they wandered the desert, pursued by the ruthless Black Paw, the secret enforcers of Mbala tradition.
+- **Motivations:**
+  - Having spent years lost in the desert, Fu'ragal’s mind has frayed, and they often speak in riddles and laughter.
+  - They were saved by a radiant entity of pure light, which became their patron, granting them eldritch powers—but only in service of *lawful* and *benevolent* deeds.
+  - They now seek purpose in a world that has no place for them, struggling between the patron’s divine will and their own fractured sense of self.
+- **Potential Paths:**
+  - Will they embrace their patron’s rigid morality, or rebel against its control?
+  - Can they evade the Black Paw forever, or will they seek to reclaim their lost royal status?
+  - Do they truly serve a being of light, or is something far more alien wearing the guise of purity?
+
