@@ -1,4 +1,4 @@
-# **Character Ideas: Act I – Adán’s Invasion**
+# ACT I
 
 ## **Overview**
 
