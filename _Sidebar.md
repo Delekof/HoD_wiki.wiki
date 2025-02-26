@@ -23,3 +23,5 @@
 > - [Scenarios](Scenarios)
 > - [Creatures](Creatures)
 > - [Loot](Items)
+> - [Loot Tables](Loot-tables)
+> - [Encounter Tables](Random-encounter-tables)
