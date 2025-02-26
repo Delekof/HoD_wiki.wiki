@@ -13,7 +13,7 @@
 > - [Feats](Feats)
 > - [Character Ideas](Character-ideas)
 - DM Zone
-> - [Gameplay Suggestions](Playing-the-Game)
+> - [Gameplay Suggestions](Running-the-Game)
 > - [Premade Campaigns](Campaigns)
 > > [ACT I](ACT%20I)
 
