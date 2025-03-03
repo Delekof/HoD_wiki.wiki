@@ -43,4 +43,19 @@ Only the foolish or the desperate attempt to cross these mountains. These encoun
 
 ---
 
-These encounters emphasize the **unforgiving brutality of the mountains**, the **hostile landscape**, and the **terrifying creatures that rule the heights.** Would you like to refine this further or move on to the **plains table**?
+# **Act I: Plains Encounter Table**
+
+The **Great Centaur Plains** stretch endlessly between **towering mountains and the massive serpentine river** that carves through their heart. While the land appears open and free, it is anything but safe. **Centaur clans** roam the grasslands, some as traders, others as slavers. **Predators descend from the mountains**, seeking easy prey. Supplies run thin quickly in this harsh environment, and even the land itself may turn against travelers. **Crossing the plains is a necessity, but never an easy one.**
+
+## **1d8 – Plains Encounters**
+
+| **Roll** | **Encounter** |
+|---------|-------------|
+| **1** | **Centaur Slavers.** A band of **armed centaur raiders**, dragging prisoners behind them, crosses the party’s path. They may **attempt to trade**, threaten, or simply attack if they view the party as weak. |
+| **2** | **The Wandering Trader.** A lone centaur, **pulling an overburdened cart**, offers rare goods—though his prices are steep. He seems **nervous**, constantly looking to the horizon. Something is following him. |
+| **3** | **The Lost One.** A centaur, **scarred and half-starved**, stumbles toward the party. They have been **banished from their tribe** for unknown reasons. They beg for help—but refuse to say **why they were exiled.** |
+| **4** | **Hunters from the Mountains.** A **pack of starving predators** (griffons, wyverns, or dire wolves) has descended from the mountains. They **hunt relentlessly**, seeing the party as intruders in their newfound territory. |
+| **5** | **Supply Shortage.** The party discovers that their **food or water has spoiled, leaked, or been stolen**. The river is nearby—but **crocodilian beasts** lurk in its depths. Do they risk dehydration or something worse? |
+| **6** | **The Blighted Patch.** A section of grassland, **twisted and blackened**, stretches ahead. **Nothing grows here, and nothing moves.** Strange **whispers rise on the wind**, and those who linger **hear their own voices call back.** |
+| **7** | **The Flash Flood.** A sudden downpour in the mountains sends **a wall of water** surging across the plains. It arrives without warning—players have seconds to **find high ground** or risk being swept away. |
+| **8** | **The River Crossing.** The only safe way forward is a **narrow ford across the Great River**. However, a **clan of centaurs** stands on the other side, watching. They demand **a toll**, and their price is **one secret from each traveler.** |
