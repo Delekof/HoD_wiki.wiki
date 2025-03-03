@@ -90,5 +90,3 @@ These encounters offer a **mix of urban chaos, cultural splendor, and city-born 
 | **20** | **The Echo of the Old City.** At sundown, **a section of the city shifts.** For a brief moment, it becomes **something older**—**forgotten buildings, lost streets, and figures that do not belong to this time.** Those who step inside **may not step back out.** |
 
 ---
-
-These encounters showcase **the grandeur, mystery, and dangers of the drow capital**, balancing **ritual, politics, crime, and the supernatural.** Would you like any refinements, or are we ready to move forward?
