@@ -1,4 +1,6 @@
 
+
+
 # Act I: Adán's Invasion
 
 ## Introduction  
@@ -14,82 +16,170 @@ Their choices will determine who survives the fall.
 
 ---
 
-## **Session 1: The Hungering Temple**  
-### Summary  
-The party wakes inside an **ancient temple**, abandoned in the heart of the **Wood Elf Forest**. Soon, they realize the structure itself is alive—**a massive mimic**. As they flee, **Northern Invaders** arrive, drawn by rumors of treasure.  
+## **1. The Mimic Temple** *(Survival Horror – Escape from a Living Dungeon)*
 
-### Key Events  
-- **Exploring the temple ruins** (puzzle-solving, history clues, early loot).  
-- **Mimic attack!** The entire structure shifts as it tries to consume them.  
-- **Escape the temple**, pursued by shifting walls and pseudopods.  
-- **Northern Scout Encounter** – First taste of the invaders.  
+### **Setting:**
+A ruined temple, dark and overgrown. Inside, it breathes. The walls shift. The floor… is sticky.
 
-### Major NPCs  
-- **Captain Haldrek** (Placeholder: Ruthless, pragmatic lieutenant of Adán Juez).  
-- **Drow Hermit** (Lives near the temple, warns of the invasion).  
+### **Characters & Elements:**
+- **The Temple** (*itself is alive, a colossal mimic*).
+- **Mini-Mimic "Blood Cells"** (*tiny, mobile, hungry*).
+- **A dark hallway** (*leads deeper, but is that a throat?*).
 
-### Choices & Consequences  
-- **Fight or Flee?** Fighting the mimic might get extra loot but is **deadly**.  
-- **Scout Fight or Avoid?** A **risky ambush** or **stealthy escape** affects how much the scouts report back.  
+### **Challenges:**
+- **Escaping the Sticky Floor:** Strength/Dex saves to break free.
+- **Swarming Mini-Mimics:** Players must crush them or flee.
+- **The Exit Sealing:** The temple *learns*. A final **Dex save to avoid being trapped forever*.
 
----
-
-## **Session 2: Pursued by the North**  
-### Summary  
-Having escaped, the party **rushes through the forest**. The invaders are on their heels. They must navigate dangerous terrain and decide their path.  
-
-### Key Events  
-- **Travel skill challenge** – Avoid being tracked.  
-- **Northern Encampment** – Chance to sneak past or sabotage.  
-- **The Chase Begins** – The party is hunted!  
-
-### Major NPCs  
-- **Drow Refugees** – Fleeing ahead, they may provide info.  
-- **Northern Hunter Squad** – Fast, brutal, and tireless.  
-
-### Choices & Consequences  
-- **Sabotage the camp?** Delays the enemy but **risks alerting more soldiers**.  
-- **Help the refugees?** Gains **favor** but **slows the party**.  
+### **Outcomes:**
+- **Escape** = They flee the mimic.
+- **Failure** = Someone is injured, losing something valuable to digestion.
 
 ---
 
-## **Session 3: The Occupied Town**  
-### Summary  
-The party reaches a **Drow village**—but it’s already fallen. The Northern Invaders have taken control, forcing the party to find another route.  
+## **2. First Encounter with the Northerners** *(Stealth or Combat – Ambush in the Forest)*
 
-### Key Events  
-- **Scouting the occupied town** – See how the invaders govern.  
-- **Avoiding patrols** – Choose a path around the settlement.  
-- **Moral Dilemma** – A **Drow noble** is about to be executed. Do they intervene?  
+### **Setting:**
+A dense forest, **twilight filtering through thick canopy**. A clearing ahead.
 
-### Major NPCs  
-- **Commander Ervig** – Charismatic, believes in “civilized conquest.”  
-- **Drow Resistance Contact** – Offers to smuggle people out.  
+### **Characters & Elements:**
+- **Northern Scouts** (*stealthy, prepared to strike*).
+- **Gun Weapons Team** (*slow but deadly if given time to fire*).
+- **Reinforcements nearby** (*a warning horn is their lifeline*).
 
-### Choices & Consequences  
-- **Rescue the noble?** Risks discovery but gains a **powerful ally**.  
-- **Ignore the town?** Ensures safety but **misses key intelligence**.  
+### **Challenges:**
+- **Perception Checks:** Do the players notice the **scouts lying in wait**?
+- **Combat or Diplomacy:** Do they **fight back, sneak past, or talk their way through**?
+- **The Horn:** If it sounds, **reinforcements rush in**. A **timed escape challenge begins.**
+
+### **Outcomes:**
+- **Victory** = They escape or silence the horn.
+- **Failure** = They must flee deeper into the forest, with **pursuers on their heels**.
+
+---
+
+## **3. Escape Through the Forest** *(Chase Scene – Desperation & Terrain Hazards)*
+
+### **Setting:**
+**Thick undergrowth**, **low visibility**, the sound of **pursuers closing in**.
+
+### **Characters & Elements:**
+- **Northern Pursuers** (*fast and relentless*).
+- **The Forest** (*can be used for cover or as an obstacle*).
+- **A Cave or Hidden Hole** (*a risky place to hide*).
+
+### **Challenges:**
+- **Athletics/Acrobatics:** Can they **outrun the enemy** through the terrain?
+- **Survival Checks:** Finding a **good hiding spot** or setting up an ambush.
+- **Environmental Hazard:** A sudden **drop into a ravine** or getting **stuck in mud**.
+
+### **Outcomes:**
+- **Escape** = They lose their pursuers.
+- **Failure** = Someone is **injured or captured**.
 
 ---
 
-## **Session 4: The Road to Tolocan**  
-### Summary  
-The party continues their escape but **crosses paths with a doomed Drow warband**—too small to win, marching toward death.  
+## **4. The Conquered Town** *(Stealth & Investigation – Gathering Intel on the Enemy)*
 
-### Key Events  
-- **Watching the warband march** – Do they warn them?  
-- **Random wilderness encounters** (predators, hazards).  
-- **Reaching a border town** – The **last friendly village** before the empire proper.  
+### **Setting:**
+A **burned-out minor drow village**, occupied by **1000 northern soldiers**.
 
-### Major NPCs  
-- **Drow Warband Captain** – Proud, refuses retreat.  
-- **Border Village Elder** – Cynical, warns of the invasion’s strength.  
+### **Characters & Elements:**
+- **Northern Army** (*relaxed but dominant*).
+- **Subjugated Drow** (*some resigned, some quietly rebellious*).
 
-### Choices & Consequences  
-- **Warn the warband?** Delays their death but **draws attention**.  
-- **Trade in town?** Can get supplies but risks **being noticed**.  
+### **Challenges:**
+- **Sneak Through the Town:** Can they **avoid patrols**?
+- **Eavesdrop or Interrogate:** Gain intel on the **enemy’s strength and tactics**.
+- **Moral Dilemma:** A **drow elder asks them for help**—do they **risk everything for a few villagers**?
+
+### **Outcomes:**
+- **Success** = They gather **valuable intel**.
+- **Failure** = They **alert the enemy** and must **escape fast**.
 
 ---
+
+## **5. The Warband & The Wrecked Ship** *(Witness a Battle – Choose a Side?)*
+
+### **Setting:**
+A **crashed northern ship**, smashed against the riverbank. Smoke rises. A **drow warband watches**.
+
+### **Characters & Elements:**
+- **Shipwrecked Northerners** (*desperate, low on supplies*).
+- **Drow Warband** (*out for revenge*).
+- **A Heroic Northerner** (*sacrifices themselves to protect their crew*).
+
+### **Challenges:**
+- **Observation Check:** Players can **gather information before acting**.
+- **Intervention:** Do they **help the drow, help the shipwrecked, or leave**?
+- **Looting the Ship:** There’s **valuable gear**, but **it’s risky**.
+
+### **Outcomes:**
+- **Choosing a Side** = Earn favor with **either the drow or northerners**.
+- **Ignoring** = Miss the **chance for supplies and influence**.
+
+---
+
+## **6. Refugee Town** *(Roleplay & Survival – A Town in Crisis)*
+
+### **Setting:**
+A **small town flooded with refugees**, **shortages everywhere**.
+
+### **Characters & Elements:**
+- **Desperate Refugees** (*hungry, sick, and scared*).
+- **Local Leaders** (*struggling to keep order*).
+
+### **Challenges:**
+- **Help the Locals:** Medicine, food, labor—what can the party provide?
+- **Learn from the Refugees:** Stories of **bigger battles and drow resistance**.
+- **Prepare for What’s Coming:** The **invaders are still advancing**.
+
+### **Outcomes:**
+- **Helping** = They gain **supplies, allies, or a safe place to rest**.
+- **Neglecting** = **Tensions rise**, and people may **turn against them later**.
+
+---
+
+## **7. Minor Hub** *(Tension – Getting into a Hostile, Well-Supplied Town)*
+
+### **Setting:**
+A **medium-sized town**, better off than the last, but **less welcoming**.
+
+### **Characters & Elements:**
+- **Hostile Guards** (*don’t trust strangers*).
+- **Merchants & Traders** (*with vital supplies*).
+
+### **Challenges:**
+- **Getting Inside:** Bribery, deception, or intimidation?
+- **Resupply:** What do they need, and at what cost?
+- **Warning the Town:** Do they believe them about the **invaders coming?**
+
+### **Outcomes:**
+- **Success** = Safe entry, supplies.
+- **Failure** = They are **chased out** or **overpay for essentials**.
+
+---
+
+## **8. Crossing the Border** *(Last Escape – Entering Tlolocan Territory)*
+
+### **Setting:**
+The **border is barely guarded**, but **young Tlolocan warriors** watch nervously.
+
+### **Characters & Elements:**
+- **Young Tlolocan Guards** (*uncertain, afraid*).
+- **An Open Border… For Now.**
+
+### **Challenges:**
+- **Convince the Guards:** Diplomacy? Bribery? Showing proof of the invasion?
+- **Sneak Through:** If they **fail to talk**, they might **force their way in**.
+
+### **Outcomes:**
+- **Success** = Safe passage.
+- **Failure** = The **border tightens**, complicating things **for future refugees**.
+
+---
+
+
 
 ## **Session 5: The Trial of Trust**  
 ### Summary  
