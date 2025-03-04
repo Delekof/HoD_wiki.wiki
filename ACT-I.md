@@ -179,165 +179,425 @@ The **border is barely guarded**, but **young Tlolocan warriors** watch nervousl
 
 ---
 
+## 9. Tlolocan Trials *(Tests of Trust and Inner Demons)*
 
+### Setting:
+The **Tlolocan council chambers**, a sacred space where trials take place.
 
-## **Session 5: The Trial of Trust**  
-### Summary  
-The party reaches **Tolocan**, the last free Drow city. The council demands a **test** before offering help.  
+### Characters & Elements:
+- **The Tlolocan Council** (*judges of the trials*).
+- **Entities in the Trials** (*manifestations of fears or doubts*).
+- **Each Party Member’s Inner Demon** (*unique to them*).
 
-### Key Events  
-- **Trial 1:** Mediate between **Drow farmers and Centaur raiders**.  
-- **Trial 2:** Defend a hamlet against **bandits or beasts**.  
+### Challenges:
+- **Trials of Trust:** Players must demonstrate their **worthiness to the Tlolocan**.
+- **Facing Inner Demons:** Each player encounters a personal test, **shared with the group**.
 
-### Major NPCs  
-- **Tolocan Council Member** – Wary of outsiders.  
-- **Centaur Chieftain** – Has a legitimate claim to the land.  
-
-### Choices & Consequences  
-- **Fail the trials?** Tolocan **refuses aid**.  
-- **Convince the Centaur?** Establishes **future peace**.  
-
----
-
-## **Session 6: The Betrayal**  
-### Summary  
-Tolocan suddenly **celebrates an alliance**—**with the Northern Invaders!** The party is now **trapped** and must escape.  
-
-### Key Events  
-- **Grand Feast** – Realization of betrayal.  
-- **Northern Officers Arrive** – They recognize the party.  
-- **Escape from Tolocan** – Chase sequence!  
-
-### Major NPCs  
-- **Tolocan Leader** – Justifies the alliance.  
-- **Northern General** – Mocking, lets the party “go.”  
-
-### Choices & Consequences  
-- **Sneak or fight?** Escaping unnoticed helps later.  
-- **Confront the leader?** Changes **future relations**.  
+### Outcomes:
+- **Success** = Earn the council’s trust and access to Tlolocan aid.
+- **Failure** = Partial trust, but lingering doubts within the council.
 
 ---
 
-## **Session 7-9: The Capital in Crisis**  
-- **Traveling as refugees** (Sessions 7-8).  
-- **Reaching the Drow Grand Temple City** (Session 9).  
+## 10. Down the River *(Downtime – Trade and Travel)*
 
-- The **Spymaster** appears as a “prophet.”  
-- The **Temple is damaged**, symbolizing a **crisis of faith**.  
-- The **Party is sent to the Imperial Capital**.  
+### Setting:
+A **wide, slow-moving river**, flanked by **traders and lush riverbanks**.
 
----
+### Characters & Elements:
+- **Traveling Merchants** (*buy, sell, and trade*).
+- **Geographical Features** (*changing terrain, wildlife*).
 
-## **Session 10-11: The Emperor’s Folly**  
-### Summary  
-The **Emperor refuses to act**, believing in his **divine invulnerability**. Meanwhile, **Adán Juez’s army is welcomed into the city**.  
+### Challenges:
+- **Engage in Trade:** Opportunity to **resupply, gain information, or make deals**.
+- **Enjoy Downtime:** A rare chance to relax and discuss their journey so far.
 
-### Key Events  
-- **Urban exploration** – Meet merchants, nobles, spies.  
-- **Audience with the Emperor** – A **vain, deluded ruler**.  
-- **The Enemy Walks In** – The army enters peacefully.  
-
-### Choices & Consequences  
-- **Do they attempt to warn the people?**  
-- **Do they side with the Spymaster?**  
+### Outcomes:
+- **No failures—purely a roleplay and resource management scene.**
 
 ---
 
-## **Session 12-15: The Final Choice**  
-### Summary  
-- **The Invaders leave to fight a reprisal force**.  
-- **A lieutenant is left behind to rule the city**.  
-- **The Party must choose how to act**.  
+## 11. Arson Mystery *(Investigation & Conflict Resolution)*
 
-### Options:  
-1. **Follow the Invaders** – Influence the coming battle.  
-2. **Rescue the Emperor** – Prevent his **execution**.  
-3. **Fortify the city** – Prepare for the next wave.  
-4. **Stage a Rebellion** – Risk mass bloodshed.  
+### Setting:
+A **small hamlet**, a recently burned-down home, and growing tensions with a nearby centaur camp.
 
-### Final Consequences  
-- If the city **rebels too soon**, it is **slaughtered**.  
-- If the **reprisal force loses**, the **invasion expands**.  
-- If the **party does nothing**, **chaos reigns**.  
-- Regardless… **the plague will come.**  
+### Characters & Elements:
+- **The Mayor and His Sons** (*one’s home was burned, both suspect foul play*).
+- **The Younger Brother’s Wife** (*lost everything, deeply distraught*).
+- **Local Kids & The Centaur Camp** (*witnesses, but unreliable*).
+- **The Priest & Daerdre (an old woman)** (*keepers of local secrets*).
+
+### Challenges:
+- **Uncover the Arsonist:** Investigation through questioning and clues.
+- **Resolve Conflict with the Centaurs:** Diplomacy, deception, or combat.
+
+### Outcomes:
+- **Peaceful Resolution** = The hamlet and centaurs find common ground.
+- **Failure** = Rising tensions lead to open conflict.
 
 ---
 
-## **Campaign Wrap-Up**
-- The **Drow Empire collapses**.  
-- **Adán Juez’s fate is set up** for the next campaign.  
-- The **Plague begins spreading**—the party just doesn’t know it yet.  
+## 12. Return to Tlolocan *(Betrayal & Escape)*
 
-- **Encounters along the road:**  
-  - **A doomed Drow warband**, outnumbered and marching to their death.  
-  - **A village refusing entry**, overwhelmed with refugees.  
-  - **A final safe haven**, a village just outside the Drow Empire’s borders.  
+### Setting:
+Tlolocan streets filled with celebration, a false sense of victory.
 
-## **Chapter 3: The Last Free City**
-- The party reaches **Tolocan**, the last independent drow city-state.  
-- The **Tolocan Council** is wary of outsiders. Before aiding the party, they demand a **Trial of Trust**:  
-  - **A diplomatic test** – Negotiating peace between Tolocan farmers and **centaur raiders**.  
-  - **A combat test** – Defending a hamlet from bandits.  
-- Upon success, the council agrees to hear them out.  
+### Characters & Elements:
+- **Northern Lieutenant Marcella** (*a brutal warrior, reveling in victory*).
+- **Tlolocan Drow & Northern Soldiers** (*celebrating the alliance*).
+- **Drow & Northern Guards** (*controlling the city*).
 
-- However, upon returning, the party finds:  
-  - A **great feast**, welcoming new “allies.”  
-  - **Tolocan has allied with the Northern Invaders**, seeking to overthrow the Drow Empire.  
-  - Recognized by the invaders, the party must **flee once more**, pursued by Adán’s lieutenants.  
+### Challenges:
+- **Navigating the Celebration:** Finding out **why the alliance was made**.
+- **Avoiding Detection:** **Stealth or deception** to escape unnoticed.
+- **Deciding What to Do:** Warn the **Triple Alliance**, or **go underground**?
 
-## **Chapter 4: The Capital in Crisis**
-- With the **Tolocan betrayal**, the party flees across the **plains** into the **Drow Empire proper**.  
-- They join the **waves of refugees**, witnessing:  
-  - **Border fortresses abandoned** as the Drow retreat.  
-  - **Fields burned** to deny the enemy resources.  
-  - **Drow nobles fleeing** while commoners are left to suffer.  
-- They arrive at **the Grand Temple City**, the heart of the Drow faith.  
-  - The **Great Pyramid** stands **cracked**, its faith shattered by defeat.  
+### Outcomes:
+- **Escape Cleanly** = The party regroups safely.
+- **Failure** = They are **hunted as fugitives**.
 
-- In the city, they meet:  
-  - A **prophet** who claims they are “chosen” to save the empire.  
-  - **In truth, this is the empire’s spymaster**, seeking useful assets in the war.  
-  - The party is **sent to the Imperial Capital**—the last stronghold of Drow rule.  
+---
 
-## **Chapter 5: The Emperor’s Blindness**
-- Arriving at the **Imperial Capital**, built upon a vast lake, they find:  
-  - A **city overrun with refugees**, struggling to sustain itself.  
-  - **Imperial agents**, who give the party wealth to make themselves presentable.  
-  - **A grand marketplace**, a last bastion of prosperity amid chaos.  
-- Days pass before they are granted an audience with the **Emperor**.  
+## 13. Flight, The Antimages *(Evasion or Combat – Deadly Pursuit)*
 
-- The **Emperor is dismissive**, convinced that his rule is divine and unshakable.  
-  - He believes he can negotiate with the invaders.  
-  - The **Spymaster pleads** for the party’s help in convincing him otherwise.  
-- Before any resolution can be made, **Adán’s army arrives at the gates.**  
-- Instead of attacking, **they are welcomed inside.**  
+### Setting:
+A dangerous road leading out of Tlolocan.
 
-## **Chapter 6: The Fall of the Capital**
-- **Adán Juez and his lieutenants enter the city, unopposed.**  
-  - The Emperor believes he can control them.  
-  - The **party is now trapped** in an occupied city.  
-- The Spymaster organizes a **resistance**, giving the party options:  
-  - **Escape the city** before the inevitable crackdown.  
-  - **Hide among the people**, aiding resistance cells.  
-  - **Strike at the invaders**, assassinating key figures.  
-- Regardless of their choice, **the Emperor is placed under house arrest**, a puppet ruler.  
+### Characters & Elements:
+- **Lieutenant Lucca** (*master archer, a sniper with deadly precision*).
+- **Two Antimages** (*nullifying magic and tracking spellcasters*).
 
-## **Final Chapter: The Last Choice**
-The **invaders leave the city**, heading east to the coast.  
-- They will face **a reprisal force from their homeland**, sent to stop the illegal invasion.  
-- However, without intervention, the **reprisal force will lose** and **reinforce Adán’s army instead**.  
+### Challenges:
+- **Avoiding Detection:** **Stealth, diversions, or bribery**.
+- **Surviving Combat:** If they fight, **Lucca's longbow and the Antimages are lethal**.
 
-The party must choose:  
-1. **Follow the invaders** – They can influence the battle’s outcome.  
-2. **Organize an evacuation** – Save as many citizens as possible.  
-3. **Fortify the city** – Prepare for future retaliation.  
-4. **Reclaim the capital** – Remove the lieutenant left in charge.  
+### Outcomes:
+- **Evade the Hunters** = Safe passage.
+- **Fight & Lose** = Capture or **severe injuries**.
+- **Fight & Win** = **Earn powerful enemies but prove their strength**.
 
-- If the party **fails to prevent a massacre**, the reprisal force **joins Adán Juez**, leading to a second wave of destruction.  
-- If they **save the Emperor**, he may remain a puppet ruler or flee into exile.  
-- If they **fail to control the city’s fate**, chaos will consume it.  
+---
 
-Regardless of the party’s choices, **the plague is coming**, brought by the invaders themselves.  
+## 14. Main Temple Town *(Desperation & False Prophecy)*
+
+### Setting:
+A **ruined holy town**, half-destroyed by magical backlash.
+
+### Characters & Elements:
+- **Crumbling Town** (*fleeing refugees, broken buildings*).
+- **The "Prophet"** (*a manipulative spymaster, posing as divine guidance*).
+
+### Challenges:
+- **Interpreting the "Prophecy":** A riddle or manipulation?
+- **Seeking Refuge:** Navigating the ruins safely.
+
+### Outcomes:
+- **Follow the "Prophet"** = Gain direction but risk manipulation.
+- **Doubt & Investigate** = Uncover **the spymaster's deception**.
+
+---
+
+## 15. Refugee Caravans *(Mass Migration – Chaos & Survival)*
+
+### Setting:
+A **long, winding road** **clogged with refugees**, barely functional infrastructure.
+
+### Characters & Elements:
+- **Desperate Families** (*seeking food, water, shelter*).
+- **Triple Alliance Officials** (*trying to maintain order*).
+- **Opportunistic Bandits** (*preying on the weak*).
+
+### Challenges:
+- **Navigating the Crowds:** Finding safe passage through the exodus.
+- **Securing Supplies:** Trade, barter, or steal to survive.
+- **Dealing with Bandits:** Fight, negotiate, or outmaneuver them.
+
+### Outcomes:
+- **Safe Passage** = The party reaches the capital unscathed.
+- **Failure** = The party loses resources or suffers injuries.
+
+---
+
+## 16. Arrival at the Capital *(Political Intrigue & Preparation)*
+
+### Setting:
+A sprawling **city on a lake**, where **canoe ferries navigate the waterways**.
+
+### Characters & Elements:
+- **A Generous Agent of the Emperor** (*offering funds & hospitality*).
+- **Bustling Market District** (*rare goods, hidden informants*).
+
+### Challenges:
+- **Shopping & Resupply:** Finding crucial gear.
+- **Navigating Bureaucracy:** Gaining favor for an audience with the emperor.
+- **Gathering Information:** Understanding the city’s power dynamics.
+
+### Outcomes:
+- **Well-Prepared** = Players are set for what’s coming.
+- **Unprepared** = They may lack key items or knowledge.
+
+---
+
+## 17. Audience with the Emperor *(Court Politics & Deception)*
+
+### Setting:
+The **Grand Throne Room** of the Triple Alliance capital, an opulent space filled with courtiers and advisors.
+
+### Characters & Elements:
+- **The Emperor** (*proud, dismissive, believes he knows best*).
+- **The Spymaster ("Prophet")** (*reveals their true identity, seeks aid*).
+- **Triple Alliance Nobles** (*some in favor of war, others hesitant*).
+
+### Challenges:
+- **Convincing the Emperor:** The party must make him see the truth of the northern invasion.
+- **Navigating the Court:** Avoid offending powerful nobles.
+- **Trusting the Spymaster:** Do they accept his guidance or remain wary?
+
+### Outcomes:
+- **Emperor Listens** = Potential aid against the invasion.
+- **Emperor Ignores** = He proceeds with his own plans, which spell disaster.
+- **Spymaster Gains Favor** = A powerful but secretive ally.
+
+---
+
+## 18. Left in Limbo *(House Arrest & Planning an Escape)*
+
+### Setting:
+A **lavish but locked palace chamber**, where the party is held until further notice.
+
+### Characters & Elements:
+- **Household Guards** (*watching their every move*).
+- **The Spymaster** (*visits in secret to offer a way out*).
+
+### Challenges:
+- **Breaking Out:** Do they escape now or wait for another audience?
+- **Gaining Allies:** Using court servants or guards to smuggle information.
+- **Interrogation Risk:** If caught, they may face the Emperor’s wrath.
+
+### Outcomes:
+- **Escape Successfully** = The party is free but hunted.
+- **Stay & Plot** = They await their fate, but gain time to gather resources.
+
+---
+
+## 19. The Foolish Emperor *(Catastrophic Mistake – Northern Troops Arrive)*
+
+### Setting:
+The **streets of the capital**, as **northern soldiers** are welcomed in with open arms.
+
+### Characters & Elements:
+- **The Emperor** (*believes he can negotiate*).
+- **Northern Officers** (*pretending to be diplomats*).
+- **Conflicted Nobles** (*some pleased, others worried*).
+
+### Challenges:
+- **Witnessing the Betrayal:** The party must decide whether to act or observe.
+- **Avoiding Detection:** The northern army is searching for troublemakers.
+- **Finding an Escape Route:** The city is tightening security.
+
+### Outcomes:
+- **Party Intervenes** = They risk their lives but may sway opinions.
+- **Stay Silent** = They lose an opportunity to prevent disaster.
+- **Escape the City** = They avoid immediate danger but leave others behind.
+
+---
+
+## 20. Escaping the City *(Panic & Chaos as the Takeover Begins)*
+
+### Setting:
+A **capital city in turmoil**, as the northern forces begin taking control.
+
+### Characters & Elements:
+- **Triple Alliance Loyalists** (*some resisting, others surrendering*).
+- **Northern Occupiers** (*establishing control, hunting for troublemakers*).
+- **Desperate Civilians** (*trying to flee or hide*).
+
+### Challenges:
+- **Navigating the Streets:** Finding a safe way out without getting caught.
+- **Rescuing Important Figures:** Helping nobles or resistance leaders escape.
+- **Choosing a Path:** Flee through the gates, use underground tunnels, or steal a boat.
+
+### Outcomes:
+- **Safe Escape** = They leave the city before full lockdown.
+- **Caught by Northerners** = They must fight or surrender.
+- **Stay Behind** = They may rally resistance but at great risk.
+
+---
+
+## 21. Subversive Activities *(Striking Back at the Occupation)*
+
+### Setting:
+The **outskirts of the capital**, now a hub for resistance and refugees.
+
+### Characters & Elements:
+- **Signs of the Plague** (*spreading unnoticed among the population*).
+- **Supply Caravans & Patrols** (*targets for sabotage*).
+- **Hints of the Northern Reprisal Force** (*an incoming faction from the north*).
+
+### Challenges:
+- **Striking at Supply Lines:** Sabotaging northern logistics.
+- **Gathering Information:** Learning about the northern reinforcements.
+- **Plague Warnings:** Recognizing the first signs of the epidemic.
+
+### Outcomes:
+- **Successful Sabotage** = Weakens the invaders' hold.
+- **Gather Vital Intel** = Discover the looming threat of the reprisal force.
+- **Ignore the Plague** = The epidemic spreads unchecked.
+
+---
+
+# Act I: Scene-by-Scene Breakdown (Paths A & B)
+
+## 22A. The Riot *(Final Stand in the Capital – Emperor’s Fate)*
+
+### Setting:
+The **royal palace**, where **angry nobles and resistance fighters rise up**.
+
+### Characters & Elements:
+- **Flamethrower-Wielding Lieutenant** (*brutal, commanding the last northern forces*).
+- **Angry Nobles & Civilians** (*tired of oppression, ready to riot*).
+- **Triple Alliance Emperor** (*still under house arrest, awaiting judgment*).
+
+### Challenges:
+- **Controlling the Riot:** Do they direct the mob or let chaos reign?
+- **Fighting the Lieutenant:** A deadly battle for control of the palace.
+- **Deciding the Emperor’s Fate:** Execution, exile, or reinstatement?
+
+### Outcomes:
+- **The Emperor Lives** = He becomes a puppet or symbol for the resistance.
+- **The Emperor Dies** = Chaos spreads, leaving a power vacuum.
+- **The City Burns** = If events spiral out of control, full-scale war erupts.
+
+---
+
+## 22B. Following the Army *(Tracking the Northerners to the Reprisal Battle)*
+
+### Setting:
+The **open plains**, where the **northern army marches to meet their own reinforcements**.
+
+### Characters & Elements:
+- **Northern & Tlolocan Scouts** (*monitoring the surroundings*).
+- **The Joint Northern-Tlolocan Army** (*moving toward a decisive battle*).
+
+### Challenges:
+- **Keeping a Low Profile:** Avoiding patrols and staying hidden.
+- **Predicting the Battle’s Outcome:** Determining if and how to intervene.
+- **Finding Weaknesses:** Looking for ways to sabotage either side.
+
+### Outcomes:
+- **Remain Undetected** = They stay safe but have little influence.
+- **Actively Interfere** = They risk their lives but might change the battle’s course.
+
+---
+
+## 23B. The Reprisal *(A Battle Between Northerners & Their Own People)*
+
+### Setting:
+A **disgruntled Triple Alliance drow town**, where **battle erupts** between invaders and their own kind.
+
+### Characters & Elements:
+- **Panchuelo (Leader of the Reprisal Force)** (*sent to stop Adán*).
+- **Northern Army with Allies** (*led by Adán’s forces*).
+- **Local Drow Citizens** (*reluctant participants in the fight*).
+
+### Challenges:
+- **Choosing a Side:** Do they help the reprisal force or let it fall?
+- **Tactical Engagement:** Sabotaging key targets or assassinating leaders.
+- **Convincing the Locals:** Rallying the town to aid in the battle.
+
+### Outcomes:
+- **Panchuelo’s Defeat** = The reprisal force joins Adán’s army.
+- **Panchuelo’s Victory** = The northern invasion suffers a setback.
+- **The Town Burns** = If neither side wins quickly, the civilians suffer.
+
+---
+
+## 24. The Siege *(Defending the Capital – A Desperate Stand)*
+
+### Setting:
+The **fortified city**, with barricades, siege weapons, and the plague tearing through the population.
+
+### Characters & Elements:
+- **Drow Defenders** (*loyal remnants of the Triple Alliance*).
+- **Civilians & Refugees** (*trapped, desperate to escape*).
+- **Northern Army & Tlolocan Soldiers** (*preparing for full-scale assault*).
+
+### Challenges:
+- **Fortify the City:** Reinforce weak points before the battle begins.
+- **Smuggle People Out:** Finding hidden routes for evacuations.
+- **Hold the Boundaries:** Combat against siege towers and war engines.
+
+### Outcomes:
+- **Successful Defense** = They hold out, but at great cost.
+- **Partial Success** = The walls fall, but many escape.
+- **Total Defeat** = The city is lost to slaughter.
+
+---
+
+## 25. The Massacre *(Chaos & Blood in the Streets)*
+
+### Setting:
+The **streets of the capital**, now an apocalyptic war zone.
+
+### Characters & Elements:
+- **Rivers of Blood** (*pools of corpses, collapsed buildings*).
+- **Fighting in the Streets** (*civilians caught in crossfire*).
+- **Plague Spreading Rapidly** (*dead rising, infections visible*).
+
+### Challenges:
+- **Save Civilians:** Rescue those who can still escape.
+- **Fight Against Overwhelming Odds:** Push back or retreat.
+- **Organize the Defenders:** Form a last stand or strategic retreat.
+
+### Outcomes:
+- **City Saved** = A fragile victory, but the people survive.
+- **City Falls** = The invaders take full control.
+- **Plague Accelerates** = The infection spirals out of control.
+
+---
+
+## 26. Final Confrontation *(Battle Against Adán Juez & His Lieutenants)*
+
+### Setting:
+A **ruined battlefield**, the remnants of the capital or the last stronghold of resistance.
+
+### Characters & Elements:
+- **Adán Juez** (*leader of the northern forces, brilliant strategist*).
+- **Remaining Lieutenants** (*each a dangerous threat*).
+- **The Last Defenders** (*survivors, fighting to the bitter end*).
+
+### Challenges:
+- **Fighting the Lieutenants:** Each lieutenant presents a unique challenge.
+- **Facing Adán Juez:** A climactic duel, testing everything the party has learned.
+- **Deciding the Future:** Kill, capture, or turn Adán to another cause?
+
+### Outcomes:
+- **Adán Falls** = The northern army fractures.
+- **Adán Wins** = The conquest continues, reshaping the world.
+- **A New Order?** = A different future emerges from the ashes.
+
+---
+
+## 27. Aftermath *(The World After the War & The Plague’s Legacy)*
+
+### Setting:
+The world **reeling from war and disease**, reshaped by the party’s choices.
+
+### Characters & Elements:
+- **The Plague Continues** (*uncontrolled, still spreading*).
+- **New Leaders Rise** (*who fills the power vacuum?*).
+- **Survivors Seek Hope** (*rebuilding or fleeing to new lands*).
+
+### Challenges:
+- **Dealing with the Plague:** Is there a way to slow or stop it?
+- **Rebuilding the World:** Who will rule the lands now?
+- **Consequences of the Party’s Choices:** Their legacy, for better or worse.
+
+### Outcomes:
+- **A Broken World** = Scattered survivors in a land of ruin.
+- **A New Empire** = One side emerges as the dominant force.
+- **Hope for the Future** = A fragile peace is forged.
 
 ---
 
